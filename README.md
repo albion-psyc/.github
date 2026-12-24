@@ -1,0 +1,2 @@
+# .github
+PSYC Albion Online Cheat — Aimbot, ESP, chams and radar for Albion Online, checked after every game update. Full build with every module unlocked, Easy Anti-Cheat bypassed, updated 24.12.2026 for Windows 10/11.
